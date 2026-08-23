@@ -104,18 +104,20 @@
 
 ###
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=d-nihalani&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
+<div data-importer="border">
+  <img style="width: 100%;" src="https://capsule-render.vercel.app/api?type=waving&height=96&section=header&reversal=true&fontSize=-5&fontColor=FFFFFF&fontAlign=39&fontAlignY=0&stroke=-&desc=%F0%9F%93%8AStats%20for%20the%20nerds&descSize=20&descAlign=14&descAlignY=26&textBg=false&color=gradient" />
 </div>
 
-###
+<div data-importer="stats" align="center">
+  <img src="https://streak-stats.demolab.com?user=d-nihalani&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph" />
+</div>
 
-<br clear="both">
+<br clear="both" />
 
 <picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/d-nihalani/d-nihalani/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/d-nihalani/d-nihalani/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/d-nihalani/d-nihalani/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/d-nihalani/d-nihalani/pacman-output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/d-nihalani/d-nihalani/pacman-output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/d-nihalani/d-nihalani/pacman-output/pacman-contribution-graph.svg">
 </picture>
 
 ###
